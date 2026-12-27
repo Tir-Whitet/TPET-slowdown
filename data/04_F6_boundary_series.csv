@@ -1,0 +1,206 @@
+year,macro_boundary,transport_kg_s,sign_convention
+1982,West,12948239.52422184,positive=inward contribution; negative=outward contribution
+1983,West,15254298.167726666,positive=inward contribution; negative=outward contribution
+1984,West,12473390.924267529,positive=inward contribution; negative=outward contribution
+1985,West,13573596.474780828,positive=inward contribution; negative=outward contribution
+1986,West,10796121.99936259,positive=inward contribution; negative=outward contribution
+1987,West,14654099.918487608,positive=inward contribution; negative=outward contribution
+1988,West,16989807.416210465,positive=inward contribution; negative=outward contribution
+1989,West,17114453.952072836,positive=inward contribution; negative=outward contribution
+1990,West,13516087.769222546,positive=inward contribution; negative=outward contribution
+1991,West,15586050.96997127,positive=inward contribution; negative=outward contribution
+1992,West,14017624.81726709,positive=inward contribution; negative=outward contribution
+1993,West,18104255.76429323,positive=inward contribution; negative=outward contribution
+1994,West,12048305.923330816,positive=inward contribution; negative=outward contribution
+1995,West,16165541.307295743,positive=inward contribution; negative=outward contribution
+1996,West,15642374.69866134,positive=inward contribution; negative=outward contribution
+1997,West,12221180.881993204,positive=inward contribution; negative=outward contribution
+1998,West,19664879.80126032,positive=inward contribution; negative=outward contribution
+1999,West,13825600.19805862,positive=inward contribution; negative=outward contribution
+2000,West,14659574.158704674,positive=inward contribution; negative=outward contribution
+2001,West,14045427.659410931,positive=inward contribution; negative=outward contribution
+2002,West,11833572.640886176,positive=inward contribution; negative=outward contribution
+2003,West,19276766.621556528,positive=inward contribution; negative=outward contribution
+2004,West,14508862.203827113,positive=inward contribution; negative=outward contribution
+2005,West,15811005.18691491,positive=inward contribution; negative=outward contribution
+2006,West,12646845.47642674,positive=inward contribution; negative=outward contribution
+2007,West,15290953.7236557,positive=inward contribution; negative=outward contribution
+2008,West,13554590.694587588,positive=inward contribution; negative=outward contribution
+2009,West,16568759.209324222,positive=inward contribution; negative=outward contribution
+2010,West,17448580.78013932,positive=inward contribution; negative=outward contribution
+2011,West,15479127.50738294,positive=inward contribution; negative=outward contribution
+2012,West,16150260.127934543,positive=inward contribution; negative=outward contribution
+2013,West,15297781.253606563,positive=inward contribution; negative=outward contribution
+2014,West,17000210.237193253,positive=inward contribution; negative=outward contribution
+2015,West,12673942.49042457,positive=inward contribution; negative=outward contribution
+2016,West,15655747.427304655,positive=inward contribution; negative=outward contribution
+2017,West,16164755.394802392,positive=inward contribution; negative=outward contribution
+2018,West,17480322.686282642,positive=inward contribution; negative=outward contribution
+2019,West,16180341.98057292,positive=inward contribution; negative=outward contribution
+2020,West,19191983.087602098,positive=inward contribution; negative=outward contribution
+2021,West,17653561.417912595,positive=inward contribution; negative=outward contribution
+2022,West,13843184.820427096,positive=inward contribution; negative=outward contribution
+1982,East,-33557609.68545212,positive=inward contribution; negative=outward contribution
+1983,East,-39541301.7273282,positive=inward contribution; negative=outward contribution
+1984,East,-33275549.89941051,positive=inward contribution; negative=outward contribution
+1985,East,-30256137.89596609,positive=inward contribution; negative=outward contribution
+1986,East,-25552995.925357062,positive=inward contribution; negative=outward contribution
+1987,East,-34066447.98272245,positive=inward contribution; negative=outward contribution
+1988,East,-36722704.61823376,positive=inward contribution; negative=outward contribution
+1989,East,-36939657.18725288,positive=inward contribution; negative=outward contribution
+1990,East,-32866127.496506203,positive=inward contribution; negative=outward contribution
+1991,East,-30671406.45622593,positive=inward contribution; negative=outward contribution
+1992,East,-30991950.16456712,positive=inward contribution; negative=outward contribution
+1993,East,-38394561.74156531,positive=inward contribution; negative=outward contribution
+1994,East,-29089427.04575647,positive=inward contribution; negative=outward contribution
+1995,East,-37650988.07808178,positive=inward contribution; negative=outward contribution
+1996,East,-29046390.53191511,positive=inward contribution; negative=outward contribution
+1997,East,-27588373.546951115,positive=inward contribution; negative=outward contribution
+1998,East,-39559053.30520044,positive=inward contribution; negative=outward contribution
+1999,East,-27148500.0889936,positive=inward contribution; negative=outward contribution
+2000,East,-28320858.92173314,positive=inward contribution; negative=outward contribution
+2001,East,-29543364.129523315,positive=inward contribution; negative=outward contribution
+2002,East,-20957661.059880704,positive=inward contribution; negative=outward contribution
+2003,East,-39158452.39675949,positive=inward contribution; negative=outward contribution
+2004,East,-31530830.95098306,positive=inward contribution; negative=outward contribution
+2005,East,-31978832.291514285,positive=inward contribution; negative=outward contribution
+2006,East,-28238494.20654064,positive=inward contribution; negative=outward contribution
+2007,East,-32016216.750740267,positive=inward contribution; negative=outward contribution
+2008,East,-30237930.24452257,positive=inward contribution; negative=outward contribution
+2009,East,-37771842.14502114,positive=inward contribution; negative=outward contribution
+2010,East,-31060680.180285186,positive=inward contribution; negative=outward contribution
+2011,East,-31756743.46537109,positive=inward contribution; negative=outward contribution
+2012,East,-32031947.216863625,positive=inward contribution; negative=outward contribution
+2013,East,-32203459.38425948,positive=inward contribution; negative=outward contribution
+2014,East,-36503246.359296285,positive=inward contribution; negative=outward contribution
+2015,East,-33030688.61402565,positive=inward contribution; negative=outward contribution
+2016,East,-27131549.35459472,positive=inward contribution; negative=outward contribution
+2017,East,-30917375.34885532,positive=inward contribution; negative=outward contribution
+2018,East,-28360359.50803534,positive=inward contribution; negative=outward contribution
+2019,East,-34471742.6483344,positive=inward contribution; negative=outward contribution
+2020,East,-44043584.010647215,positive=inward contribution; negative=outward contribution
+2021,East,-37011672.018573545,positive=inward contribution; negative=outward contribution
+2022,East,-27004555.94014685,positive=inward contribution; negative=outward contribution
+1982,North,8293593.584481875,positive=inward contribution; negative=outward contribution
+1983,North,12024194.073183477,positive=inward contribution; negative=outward contribution
+1984,North,13959203.143973038,positive=inward contribution; negative=outward contribution
+1985,North,8602397.28685216,positive=inward contribution; negative=outward contribution
+1986,North,6243234.321060408,positive=inward contribution; negative=outward contribution
+1987,North,7360505.812803166,positive=inward contribution; negative=outward contribution
+1988,North,10514801.52912012,positive=inward contribution; negative=outward contribution
+1989,North,4948633.899184283,positive=inward contribution; negative=outward contribution
+1990,North,11725594.543189064,positive=inward contribution; negative=outward contribution
+1991,North,6427853.487595483,positive=inward contribution; negative=outward contribution
+1992,North,8795414.907989461,positive=inward contribution; negative=outward contribution
+1993,North,9806847.823208785,positive=inward contribution; negative=outward contribution
+1994,North,10655174.192092234,positive=inward contribution; negative=outward contribution
+1995,North,10022075.220506243,positive=inward contribution; negative=outward contribution
+1996,North,6922986.755058202,positive=inward contribution; negative=outward contribution
+1997,North,6718427.543972692,positive=inward contribution; negative=outward contribution
+1998,North,10433328.83169699,positive=inward contribution; negative=outward contribution
+1999,North,4314739.861403111,positive=inward contribution; negative=outward contribution
+2000,North,6745863.807276522,positive=inward contribution; negative=outward contribution
+2001,North,7044275.753419593,positive=inward contribution; negative=outward contribution
+2002,North,3658819.701915001,positive=inward contribution; negative=outward contribution
+2003,North,8355541.393952769,positive=inward contribution; negative=outward contribution
+2004,North,6109704.205409149,positive=inward contribution; negative=outward contribution
+2005,North,6541623.476344205,positive=inward contribution; negative=outward contribution
+2006,North,7485710.443241196,positive=inward contribution; negative=outward contribution
+2007,North,7633078.110069312,positive=inward contribution; negative=outward contribution
+2008,North,8046556.49342641,positive=inward contribution; negative=outward contribution
+2009,North,5751647.492188083,positive=inward contribution; negative=outward contribution
+2010,North,5103458.837842404,positive=inward contribution; negative=outward contribution
+2011,North,8450402.25656472,positive=inward contribution; negative=outward contribution
+2012,North,7406384.326178852,positive=inward contribution; negative=outward contribution
+2013,North,8064309.372904432,positive=inward contribution; negative=outward contribution
+2014,North,7698853.8000236275,positive=inward contribution; negative=outward contribution
+2015,North,8370893.967004264,positive=inward contribution; negative=outward contribution
+2016,North,5841756.764717073,positive=inward contribution; negative=outward contribution
+2017,North,6236123.812809415,positive=inward contribution; negative=outward contribution
+2018,North,5801930.51090732,positive=inward contribution; negative=outward contribution
+2019,North,5970301.2154519055,positive=inward contribution; negative=outward contribution
+2020,North,8299327.824506779,positive=inward contribution; negative=outward contribution
+2021,North,6243792.778396767,positive=inward contribution; negative=outward contribution
+2022,North,4997983.637473147,positive=inward contribution; negative=outward contribution
+1982,South,15111218.591699338,positive=inward contribution; negative=outward contribution
+1983,South,15308525.685280193,positive=inward contribution; negative=outward contribution
+1984,South,10630046.613170505,positive=inward contribution; negative=outward contribution
+1985,South,14903039.236669946,positive=inward contribution; negative=outward contribution
+1986,South,12544108.12517695,positive=inward contribution; negative=outward contribution
+1987,South,16149127.965069264,positive=inward contribution; negative=outward contribution
+1988,South,16348270.99963,positive=inward contribution; negative=outward contribution
+1989,South,20447003.93368328,positive=inward contribution; negative=outward contribution
+1990,South,13705907.694774264,positive=inward contribution; negative=outward contribution
+1991,South,14884424.89953871,positive=inward contribution; negative=outward contribution
+1992,South,13219033.385299109,positive=inward contribution; negative=outward contribution
+1993,South,16289538.120636445,positive=inward contribution; negative=outward contribution
+1994,South,10164745.29192913,positive=inward contribution; negative=outward contribution
+1995,South,16459143.806775888,positive=inward contribution; negative=outward contribution
+1996,South,13867915.35907678,positive=inward contribution; negative=outward contribution
+1997,South,12918882.12665702,positive=inward contribution; negative=outward contribution
+1998,South,17169194.823275,positive=inward contribution; negative=outward contribution
+1999,South,17322161.011773348,positive=inward contribution; negative=outward contribution
+2000,South,16197531.03614694,positive=inward contribution; negative=outward contribution
+2001,South,15036738.634065207,positive=inward contribution; negative=outward contribution
+2002,South,14797125.784650594,positive=inward contribution; negative=outward contribution
+2003,South,18569636.13001592,positive=inward contribution; negative=outward contribution
+2004,South,16624692.709427403,positive=inward contribution; negative=outward contribution
+2005,South,16119614.847587392,positive=inward contribution; negative=outward contribution
+2006,South,14457827.429365013,positive=inward contribution; negative=outward contribution
+2007,South,16624634.190495944,positive=inward contribution; negative=outward contribution
+2008,South,17236454.425768778,positive=inward contribution; negative=outward contribution
+2009,South,19121262.853760667,positive=inward contribution; negative=outward contribution
+2010,South,17648483.935376506,positive=inward contribution; negative=outward contribution
+2011,South,16462866.182339596,positive=inward contribution; negative=outward contribution
+2012,South,15784526.716944134,positive=inward contribution; negative=outward contribution
+2013,South,15946998.197289426,positive=inward contribution; negative=outward contribution
+2014,South,18673221.552266423,positive=inward contribution; negative=outward contribution
+2015,South,15441181.559720898,positive=inward contribution; negative=outward contribution
+2016,South,17829853.984451916,positive=inward contribution; negative=outward contribution
+2017,South,18449390.722583715,positive=inward contribution; negative=outward contribution
+2018,South,16165998.28029358,positive=inward contribution; negative=outward contribution
+2019,South,19518734.02829437,positive=inward contribution; negative=outward contribution
+2020,South,22809994.59894117,positive=inward contribution; negative=outward contribution
+2021,South,22483746.464967016,positive=inward contribution; negative=outward contribution
+2022,South,15505673.363330465,positive=inward contribution; negative=outward contribution
+1982,Total,2795442.0149509367,positive=closed-boundary net convergence
+1983,Total,3045716.198862132,positive=closed-boundary net convergence
+1984,Total,3787090.782000564,positive=closed-boundary net convergence
+1985,Total,6822895.102336844,positive=closed-boundary net convergence
+1986,Total,4030468.5202428848,positive=closed-boundary net convergence
+1987,Total,4097285.713637592,positive=closed-boundary net convergence
+1988,Total,7130175.326726832,positive=closed-boundary net convergence
+1989,Total,5570434.59768752,positive=closed-boundary net convergence
+1990,Total,6081462.510679672,positive=closed-boundary net convergence
+1991,Total,6226922.900879532,positive=closed-boundary net convergence
+1992,Total,5040122.945988545,positive=closed-boundary net convergence
+1993,Total,5806079.966573149,positive=closed-boundary net convergence
+1994,Total,3778798.361595711,positive=closed-boundary net convergence
+1995,Total,4995772.256496098,positive=closed-boundary net convergence
+1996,Total,7386886.28088121,positive=closed-boundary net convergence
+1997,Total,4270117.005671801,positive=closed-boundary net convergence
+1998,Total,7708350.151031867,positive=closed-boundary net convergence
+1999,Total,8314000.982241482,positive=closed-boundary net convergence
+2000,Total,9282110.080394994,positive=closed-boundary net convergence
+2001,Total,6583077.917372419,positive=closed-boundary net convergence
+2002,Total,9331857.067571068,positive=closed-boundary net convergence
+2003,Total,7043491.748765726,positive=closed-boundary net convergence
+2004,Total,5712428.167680608,positive=closed-boundary net convergence
+2005,Total,6493411.219332222,positive=closed-boundary net convergence
+2006,Total,6351889.142492317,positive=closed-boundary net convergence
+2007,Total,7532449.273480689,positive=closed-boundary net convergence
+2008,Total,8599671.369260205,positive=closed-boundary net convergence
+2009,Total,3669827.410251832,positive=closed-boundary net convergence
+2010,Total,9139843.373073043,positive=closed-boundary net convergence
+2011,Total,8635652.480916165,positive=closed-boundary net convergence
+2012,Total,7309223.954193907,positive=closed-boundary net convergence
+2013,Total,7105629.439540938,positive=closed-boundary net convergence
+2014,Total,6869039.230187021,positive=closed-boundary net convergence
+2015,Total,3455329.403124079,positive=closed-boundary net convergence
+2016,Total,12195808.821878923,positive=closed-boundary net convergence
+2017,Total,9932894.581340205,positive=closed-boundary net convergence
+2018,Total,11087891.969448203,positive=closed-boundary net convergence
+2019,Total,7197634.575984793,positive=closed-boundary net convergence
+2020,Total,6257721.500402831,positive=closed-boundary net convergence
+2021,Total,9369428.642702833,positive=closed-boundary net convergence
+2022,Total,7342285.881083854,positive=closed-boundary net convergence

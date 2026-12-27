@@ -1,0 +1,12 @@
+split_year,series,pre_slope,post_slope,delta_slope,slope_unit,method
+1995,annual median of product-own anomalies,1.6769463701537226,0.5706794749640831,-1.1062668951896395,mm warm-season-1 yr-1,OLS
+1996,annual median of product-own anomalies,1.0835973942242483,0.34224144862335915,-0.7413559456008891,mm warm-season-1 yr-1,OLS
+1997,annual median of product-own anomalies,1.2622921785073566,0.27209628978927713,-0.9901958887180795,mm warm-season-1 yr-1,OLS
+1998,annual median of product-own anomalies,1.2462260989029186,0.13212797455894673,-1.1140981243439718,mm warm-season-1 yr-1,OLS
+1999,annual median of product-own anomalies,1.3751929248772665,0.04383912839871838,-1.3313537964785482,mm warm-season-1 yr-1,OLS
+2000,annual median of product-own anomalies,1.4849831541075935,-0.040752585163521864,-1.5257357392711153,mm warm-season-1 yr-1,OLS
+2001,annual median of product-own anomalies,1.8498965280047637,0.10470959238753955,-1.745186935617224,mm warm-season-1 yr-1,OLS
+2002,annual median of product-own anomalies,2.072973164132159,0.2780308742516832,-1.7949422898804759,mm warm-season-1 yr-1,OLS
+2003,annual median of product-own anomalies,1.9913898228440983,0.2372058982828969,-1.7541839245612014,mm warm-season-1 yr-1,OLS
+2004,annual median of product-own anomalies,1.9456807453611245,0.2358516325892672,-1.7098291127718572,mm warm-season-1 yr-1,OLS
+2005,annual median of product-own anomalies,1.8931887825953901,0.23556546324798433,-1.657623319347406,mm warm-season-1 yr-1,OLS

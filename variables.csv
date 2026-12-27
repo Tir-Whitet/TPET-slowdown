@@ -1,0 +1,39 @@
+file,variable,dimensions,units,shape
+data/04_F3_ET_W2_maps.nc,core5_median_pre_slope,lat lon,mm yr-1,80x160
+data/04_F3_ET_W2_maps.nc,core5_median_post_slope,lat lon,mm yr-1,80x160
+data/04_F3_ET_W2_maps.nc,core5_median_delta_slope,lat lon,mm yr-1,80x160
+data/04_F3_ET_W2_maps.nc,tp_mask,lat lon,1,80x160
+data/04_F3_ET_W2_maps.nc,central_mask,lat lon,1,80x160
+data/04_F3_ET_W2_maps.nc,lat,lat,degrees_north,80
+data/04_F3_ET_W2_maps.nc,lon,lon,degrees_east,160
+data/04_F4_SWD_W2_maps.nc,VPD_TPMFD_delta_slope,lat lon,kPa yr-1,80x160
+data/04_F4_SWD_W2_maps.nc,Wind_TPMFD_delta_slope,lat lon,m s-1 yr-1,80x160
+data/04_F4_SWD_W2_maps.nc,P_equal_weight_delta_slope,lat lon,mm yr-1,80x160
+data/04_F4_SWD_W2_maps.nc,SM_equal_weight_delta_slope,lat lon,m3 m-3 yr-1,80x160
+data/04_F4_SWD_W2_maps.nc,tp_mask,lat lon,1,80x160
+data/04_F4_SWD_W2_maps.nc,central_mask,lat lon,1,80x160
+data/04_F4_SWD_W2_maps.nc,SWD_TPMFD_delta_slope,lat lon,W m-2 yr-1,80x160
+data/04_F4_SWD_W2_maps.nc,lat,lat,degrees_north,80
+data/04_F4_SWD_W2_maps.nc,lon,lon,degrees_east,160
+data/04_F5_MFC_W2_map.nc,MFC_W2_delta_slope,lat lon,kg m-2 s-1 yr-1,80x160
+data/04_F5_MFC_W2_map.nc,tp_mask,lat lon,1,80x160
+data/04_F5_MFC_W2_map.nc,central_mask,lat lon,1,80x160
+data/04_F5_MFC_W2_map.nc,lat,lat,degrees_north,80
+data/04_F5_MFC_W2_map.nc,lon,lon,degrees_east,160
+data/04_F8_500hPa_W2_trend_maps.nc,u_delta_slope,lat lon,m s-1 yr-1,201x481
+data/04_F8_500hPa_W2_trend_maps.nc,v_delta_slope,lat lon,m s-1 yr-1,201x481
+data/04_F8_500hPa_W2_trend_maps.nc,Z_delta_slope,lat lon,m yr-1,201x481
+data/04_F8_500hPa_W2_trend_maps.nc,lat,lat,degrees_north,201
+data/04_F8_500hPa_W2_trend_maps.nc,lon,lon,degrees_east,481
+data/F1_annual.nc,lat,lat,degrees_north,80
+data/F1_annual.nc,lon,lon,degrees_east,160
+data/F1_annual.nc,ET,lat lon,mm yr-1,80x160
+data/F8_regression.nc,u_regression_per_East_dynamic_SD,level lat lon,m s-1 per SD,1x201x481
+data/F8_regression.nc,v_regression_per_East_dynamic_SD,level lat lon,m s-1 per SD,1x201x481
+data/F8_regression.nc,Z_regression_per_East_dynamic_SD,level lat lon,m per SD,1x201x481
+data/F8_regression.nc,level,level,hPa,1
+data/F8_regression.nc,lat,lat,degrees_north,201
+data/F8_regression.nc,lon,lon,degrees_east,481
+data/tp_mask_025deg.nc,tp_mask,lat lon,1,80x160
+data/tp_mask_025deg.nc,lon,lon,degrees_east,160
+data/tp_mask_025deg.nc,lat,lat,degrees_north,80

@@ -1,0 +1,11 @@
+# Derived data held outside the code release pending clearance
+/tests-output/
+**/__pycache__/
+*.py[cod]
+*.log
+*.docx
+*.zip
+.env*
+.venv/
+.ipynb_checkpoints/
+.DS_Store

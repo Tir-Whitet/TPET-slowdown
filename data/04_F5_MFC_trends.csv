@@ -1,0 +1,2 @@
+scheme,estimator,region,unit,pre_start,pre_end,post_start,post_end,excluded_years,n_pre,n_post,pre_slope,post_slope,delta_slope,pre_intercept,post_intercept,uncertainty_low,uncertainty_high
+W2,Theil-Sen,Central,kg m-2 s-1,1982,1997,2002,2022,1998;1999;2000;2001,16,21,2.060797955279441e-07,5.487681604724205e-08,-1.5120297948070203e-07,-0.0004041285971609045,-0.00010159698395715158,-4.154374602475892e-07,6.160293240028874e-08

@@ -1,0 +1,5 @@
+scheme,metric,estimator,n_pre,n_post,pre_slope,post_slope,delta_slope
+W0,Central ET final-five annual center,OLS,18,23,1.4849831541076042,-0.04075258516353413,-1.5257357392711384
+W1,Central ET final-five annual center,OLS,17,22,1.3751929248774866,0.104709592387582,-1.2704833324899045
+W2,Central ET final-five annual center,OLS,16,21,1.246226098902887,0.2780308742516725,-0.9681952246512145
+W3,Central ET final-five annual center,OLS,14,19,1.0835973942243393,0.2358516325892711,-0.8477457616350682

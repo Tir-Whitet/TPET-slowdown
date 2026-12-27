@@ -1,0 +1,19 @@
+# Draft. Author order follows the manuscript. Confirm software credit before release.
+cff-version: 1.2.0
+message: "Please cite the versioned software archive and the study when available."
+type: software
+title: "TPET slowdown — Reproduction materials for A Slowdown in the Increase of Warm-Season Evapotranspiration over a Warming and Wetting Tibetan Plateau"
+authors:
+  - family-names: Liu
+    given-names: Jie
+  - family-names: Zhong
+    given-names: Lei
+  - family-names: Qi
+    given-names: Yuting
+  - family-names: Wang
+    given-names: Zixin
+  - family-names: Zhen
+    given-names: Na
+  - family-names: Wang
+    given-names: Anling
+# Add the version DOI, version, release date and repository URL only after confirmation.

@@ -1,0 +1,452 @@
+variable,series,product,year,raw_value,anomaly,unit,series_type
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1982,,-85.39647630406975,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1983,,-88.31568142986558,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1984,,-22.90449398560277,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1985,,-3.065602700387487,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1986,,-62.122493159103314,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1987,,-75.24385227486367,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1988,,3.30471618984906,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1989,,-44.78339873803449,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1990,,-13.615449756300308,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1991,,-15.849270306242772,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1992,,-56.083242751315865,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1993,,-38.60665894255979,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1994,,-79.77541366789211,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1995,,-57.84574944467742,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1996,,9.067266812567723,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1997,,-38.43571708877812,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1998,,-6.845727923551237,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,1999,,44.53331180464731,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2000,,91.118094804433,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2001,,29.455115987325527,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2002,,27.289354725452952,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2003,,21.64079737194673,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2004,,-11.234995810326184,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2005,,31.957990355185544,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2006,,6.746196031867072,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2007,,61.46089585670778,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2008,,63.87218855875075,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2009,,-58.95967236742331,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2010,,90.10721308103548,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2011,,44.53032397991318,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2012,,12.617651790320268,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2013,,61.68398825253256,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2014,,-1.213522599144483,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2015,,-67.87865520101829,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2016,,122.69140165967214,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2017,,69.06528019375874,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2018,,126.32236460581252,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2019,,-34.09174422966798,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2020,,-48.1209919802219,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2021,,17.494046699329303,mm warm-season-1,center
+P,P_equal_weight_anomaly,equal-weight product-own anomalies,2022,,-24.56938810006201,mm warm-season-1,center
+P,P_TPMFD,TPMFD,1982,281.35895413493154,-53.51052539459397,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1983,259.2767520759187,-75.59272745360681,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1984,273.1309913803261,-61.73848814919938,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1985,320.7654145681564,-14.104064961369147,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1986,273.59293176598,-61.27654776354552,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1987,278.4736120723964,-56.3958674571291,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1988,352.0271242472021,17.157644717676646,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1989,308.4682536061255,-26.40122592340004,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1990,330.94334772939186,-3.9261318001336463,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1991,343.19177329389714,8.322293764371636,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1992,294.908471152555,-39.96100837697048,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1993,311.8154848860565,-23.053994643469025,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1994,257.5374730111771,-77.33200651834841,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1995,280.5157829838534,-54.35369654567211,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1996,332.0596572256307,-2.809822303894805,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1997,304.8714677845924,-29.998011744933137,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1998,335.3969252800701,0.5274457505446435,mm warm-season-1,product
+P,P_TPMFD,TPMFD,1999,357.9595672427487,23.09008771322317,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2000,386.1111086908479,51.24162916132241,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2001,363.2454649847284,28.37598545520291,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2002,346.6992028297711,11.829723300245576,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2003,360.7699986833375,25.90051915381196,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2004,330.4629432687645,-4.406536260761016,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2005,348.0485886840329,13.179109154507444,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2006,331.9329776743154,-2.9365018552101105,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2007,387.7333462522544,52.86386672272886,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2008,393.8717464698824,59.00226694035689,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2009,295.2261266496937,-39.64335287983181,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2010,390.7067526876,55.83727315807448,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2011,378.8007338646148,43.93125433508925,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2012,343.79849107944244,8.929011549916936,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2013,359.1389846271108,24.26950509758529,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2014,339.8742942994714,5.004814769945881,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2015,266.98469600830344,-67.88478352122206,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2016,477.5714908100803,142.7020112805548,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2017,405.39389862564,70.52441909611446,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2018,395.1290841374821,60.25960460795659,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2019,291.803797280142,-43.065682249383485,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2020,325.11543203694697,-9.754047492578536,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2021,366.3602325328545,31.49075300332902,mm warm-season-1,product
+P,P_TPMFD,TPMFD,2022,348.5752840922176,13.705804562692094,mm warm-season-1,product
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1982,,-0.0247274748873349,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1983,,-0.0257881204731075,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1984,,-0.0407274872275657,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1985,,-0.0104514981961984,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1986,,-0.0314016371017071,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1987,,-0.0362391624133625,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1988,,-0.0050834796838402,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1989,,-0.0105021628018217,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1990,,-0.008177211706486,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1991,,-0.0083435648120577,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1992,,-0.0067605434631579,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1993,,-0.0108261641191884,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1994,,-0.0357273466640883,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1995,,-0.0334890380987871,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1996,,0.0006568680577742,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1997,,-0.0007349920984036,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1998,,0.003426492520696,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,1999,,0.0074879279649858,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2000,,0.0329732162396014,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2001,,0.0244568471180557,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2002,,0.024546948559157,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2003,,0.0193920292440715,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2004,,0.0044679753294552,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2005,,0.0094857158862888,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2006,,0.0124073376888329,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2007,,0.0153029606201212,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2008,,0.0314672030967502,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2009,,-0.0163278993116596,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2010,,0.005470279283646,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2011,,0.025597308729066,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2012,,0.0078723035284949,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2013,,-0.0043412344853954,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2014,,-0.0070409331946925,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2015,,-0.0244633680646863,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2016,,0.0295453306426003,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2017,,0.0391064682489636,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2018,,0.0175331014544472,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2019,,0.0027497673869739,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2020,,-0.0018710927704174,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2021,,0.0208766919815257,m3 m-3,center
+SM,SM_equal_weight_anomaly,equal-weight product-own anomalies,2022,,0.0082016379924505,m3 m-3,center
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1982,0.2251506519979827,-0.0269584215326787,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1983,0.2220997723858688,-0.0300093011447927,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1984,0.1947351377846508,-0.0573739357460107,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1985,0.2335348640360977,-0.0185742094945637,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1986,0.2156969133504584,-0.036412160180203,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1987,0.203465955592316,-0.0486431179383455,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1988,0.2388688111287849,-0.0132402624018766,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1989,0.2415189708075521,-0.0105901027231093,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1990,0.235137374463601,-0.0169716990670604,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1991,0.2426530400322139,-0.0094560334984476,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1992,0.240860061212399,-0.0112490123182625,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1993,0.2312715434451679,-0.0208375300854935,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1994,0.2033820954773401,-0.0487269780533213,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1995,0.203382972798999,-0.0487261007316625,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1996,0.2526955677589045,0.0005864942282429,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1997,0.2514127756330485,-0.000696297897613,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1998,0.2513198981229601,-0.0007891754077014,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,1999,0.2553920531860877,0.0032829796554262,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2000,0.2934896533242337,0.0413805797935722,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2001,0.2892204203000308,0.0371113467693693,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2002,0.2838086799882451,0.0316996064575835,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2003,0.2828616173310517,0.0307525438003902,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2004,0.25957589003242,0.0074668165017585,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2005,0.2724821933012166,0.0203731197705551,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2006,0.2685698328255229,0.0164607592948613,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2007,0.2685335540056507,0.0164244804749892,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2008,0.2922521382263404,0.0401430646956788,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2009,0.2325961974809088,-0.0195128760497527,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2010,0.2570200407133577,0.0049109671826961,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2011,0.2874354436699338,0.0353263701392723,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2012,0.2728523370159987,0.0207432634853372,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2013,0.2482197824669678,-0.0038892910636937,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2014,0.2445769989598493,-0.0075320745708122,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2015,0.2266281874362303,-0.0254808860944312,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2016,0.2867153026339823,0.0346062291033207,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2017,0.3052594315189062,0.0531503579882446,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2018,0.2758075126382803,0.0236984391076188,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2019,0.2638047986047909,0.0116957250741294,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2020,0.2510385343195641,-0.0010705392110974,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2021,0.275915616949145,0.0238065434184834,m3 m-3,product
+SM,SM_ERA5Land_swvl1,ERA5-Land swvl1,2022,0.2552293918000605,0.0031203182693989,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1982,0.1422949893977257,-0.0224965282419911,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1983,0.1432245778382945,-0.0215669398014224,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1984,0.140710478930596,-0.0240810387091208,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1985,0.1624627307418837,-0.0023287868978332,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1986,0.1384004036165058,-0.0263911140232111,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1987,0.1409563107513374,-0.0238352068883795,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1988,0.1678648206739131,0.0030733030341962,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1989,0.1543772947591828,-0.010414222880534,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1990,0.1654087932938053,0.0006172756540883,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1991,0.1575604215140491,-0.0072310961256678,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1992,0.1625194430316636,-0.0022720746080533,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1993,0.1639767194868335,-0.0008147981528834,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1994,0.1420638023648616,-0.0227277152748552,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1995,0.1465395421738052,-0.0182519754659116,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1996,0.1655187595270225,0.0007272418873055,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1997,0.1640178313405227,-0.0007736862991941,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1998,0.1724336780888104,0.0076421604490934,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,1999,0.1764843939142625,0.0116928762745455,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2000,0.1893573703253477,0.0245658526856307,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2001,0.1765938651064591,0.0118023474667422,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2002,0.1821858083004474,0.0173942906607305,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2003,0.1728230323274699,0.0080315146877529,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2004,0.1662606517968689,0.0014691341571519,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2005,0.1633898296417394,-0.0014016879979774,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2006,0.1731454337225214,0.0083539160828044,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2007,0.1789729584049701,0.0141814407652532,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2008,0.1875828591375386,0.0227913414978216,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2009,0.1516485950661504,-0.0131429225735665,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2010,0.1708211090243128,0.0060295913845959,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2011,0.1806597649585767,0.0158682473188598,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2012,0.1597928612113697,-0.0049986564283472,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2013,0.1599983397326197,-0.0047931779070972,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2014,0.1582417258211439,-0.0065497918185729,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2015,0.1413456676047754,-0.0234458500349415,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2016,0.1892759498215969,0.02448443218188,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2017,0.1898540961493995,0.0250625785096826,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2018,0.1761592814409926,0.0113677638012756,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2019,0.1585953273395353,-0.0061961903001815,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2020,0.1621198713099795,-0.0026716463297374,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2021,0.182738358184285,0.017946840544568,m3 m-3,product
+SM,SM_SiTHv2_SM1,SiTHv2 SM1,2022,0.1780744753552191,0.0132829577155022,m3 m-3,product
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1982,290.1261633468159,11.66548121081803,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1983,284.1428083649232,5.68212622892537,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1984,288.31670880136426,9.856026665366414,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1985,276.80003969860473,-1.6606424373931077,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1986,279.17572482775086,0.7150426917530126,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1987,276.85886500393315,-1.6018171320646957,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1988,265.461901879813,-12.99878025618483,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1989,278.6593898888478,0.19870775284994124,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1990,282.6914771489552,4.230795012957344,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1991,274.1648705667063,-4.295811569291516,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1992,276.55418201594904,-1.906500120048804,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1993,269.76538941137613,-8.695292724621709,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1994,283.9339973601826,5.473315224184773,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1995,286.49079734923254,8.030115213234694,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1996,280.8707307870532,2.4100486510553765,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1997,283.36678882975787,4.906106693760023,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1998,277.35286843080945,-1.1078137051883914,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,1999,275.38811099351534,-3.072571142482502,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2000,274.0543220174164,-4.4063601185814605,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2001,282.1114051282802,3.65072299228234,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2002,277.79097940625974,-0.6697027297381055,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2003,274.6633235405935,-3.7973585954043187,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2004,284.61783667640117,6.157154540403326,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2005,276.22401025629915,-2.23667187969869,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2006,280.60320633428984,2.1425241982919943,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2007,276.02002634467607,-2.440655791321774,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2008,273.97848997340645,-4.482192162591389,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2009,283.22648342153894,4.765801285541102,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2010,277.9041947912952,-0.5564873447026457,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2011,281.3276616731862,2.8669795371883424,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2012,285.8235959584395,7.362913822441669,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2013,286.0614392152175,7.6007570792196475,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2014,282.97041079610557,4.509728660107726,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2015,291.5748847076313,13.114202571633484,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2016,269.02862786953733,-9.432054266460511,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2017,272.7085747472683,-5.7521073887295415,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2018,274.3139823419394,-4.146699794058463,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2019,283.473263029408,5.0125808934101315,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2020,274.5222599944653,-3.9384221415325555,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2021,263.6879357372795,-14.772746398718368,W m-2,center
+SWD,SWD_single_source,TPMFD downward shortwave radiation,2022,260.0802389093854,-18.380443226612442,W m-2,center
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1982,290.1261633468159,11.66548121081803,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1983,284.1428083649232,5.68212622892537,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1984,288.31670880136426,9.856026665366414,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1985,276.80003969860473,-1.6606424373931077,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1986,279.17572482775086,0.7150426917530126,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1987,276.85886500393315,-1.6018171320646957,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1988,265.461901879813,-12.99878025618483,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1989,278.6593898888478,0.19870775284994124,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1990,282.6914771489552,4.230795012957344,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1991,274.1648705667063,-4.295811569291516,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1992,276.55418201594904,-1.906500120048804,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1993,269.76538941137613,-8.695292724621709,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1994,283.9339973601826,5.473315224184773,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1995,286.49079734923254,8.030115213234694,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1996,280.8707307870532,2.4100486510553765,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1997,283.36678882975787,4.906106693760023,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1998,277.35286843080945,-1.1078137051883914,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,1999,275.38811099351534,-3.072571142482502,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2000,274.0543220174164,-4.4063601185814605,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2001,282.1114051282802,3.65072299228234,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2002,277.79097940625974,-0.6697027297381055,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2003,274.6633235405935,-3.7973585954043187,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2004,284.61783667640117,6.157154540403326,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2005,276.22401025629915,-2.23667187969869,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2006,280.60320633428984,2.1425241982919943,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2007,276.02002634467607,-2.440655791321774,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2008,273.97848997340645,-4.482192162591389,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2009,283.22648342153894,4.765801285541102,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2010,277.9041947912952,-0.5564873447026457,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2011,281.3276616731862,2.8669795371883424,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2012,285.8235959584395,7.362913822441669,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2013,286.0614392152175,7.6007570792196475,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2014,282.97041079610557,4.509728660107726,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2015,291.5748847076313,13.114202571633484,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2016,269.02862786953733,-9.432054266460511,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2017,272.7085747472683,-5.7521073887295415,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2018,274.3139823419394,-4.146699794058463,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2019,283.473263029408,5.0125808934101315,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2020,274.5222599944653,-3.9384221415325555,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2021,263.6879357372795,-14.772746398718368,W m-2,product
+SWD,SWD_TPMFD,TPMFD downward shortwave radiation,2022,260.0802389093854,-18.380443226612442,W m-2,product
+VPD,VPD_single_source,TPMFD-derived VPD,1982,0.3044443568685274,0.0258337340703905,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1983,0.3115654738451733,0.0329548510470363,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1984,0.3436036525916545,0.0649930297935176,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1985,0.2688091751643033,-0.0098014476338335,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1986,0.3111538844152697,0.0325432616171327,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1987,0.3079339824461549,0.0293233596480179,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1988,0.2782134291529019,-0.0003971936452349,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1989,0.285590831140274,0.0069802083421371,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1990,0.2683072204046831,-0.0103034023934537,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1991,0.2699657206758195,-0.0086449021223173,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1992,0.2595853591198574,-0.0190252636782795,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1993,0.2752713988049211,-0.0033392239932158,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1994,0.3408685788161975,0.0622579560180606,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1995,0.3176821239346854,0.0390715011365485,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1996,0.2430231745005273,-0.0355874482976096,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1997,0.2494366049735189,-0.0291740178246179,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1998,0.265836190215045,-0.0127744325830919,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,1999,0.2347382293442974,-0.0438723934538395,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2000,0.2084580723364115,-0.0701525504617253,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2001,0.2243236991340508,-0.054286923664086,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2002,0.2199213057416731,-0.0586893170564637,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2003,0.2155328572510951,-0.0630777655470417,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2004,0.2543047352202931,-0.0243058875778438,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2005,0.2410120253583256,-0.0375985974398113,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2006,0.2631267505140359,-0.0154838722841009,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2007,0.2780444587609403,-0.0005661640371966,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2008,0.2337569058724233,-0.0448537169257135,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2009,0.3328777940534771,0.0542671712553401,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2010,0.3060604483408732,0.0274498255427363,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2011,0.2577750340682904,-0.0208355887298465,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2012,0.2720708601924799,-0.0065397626056569,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2013,0.3088158037983117,0.0302051810001748,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2014,0.301685066753435,0.023074443955298,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2015,0.3566443407206048,0.0780337179224679,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2016,0.2597986529322287,-0.0188119698659082,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2017,0.2479824618529484,-0.0306281609451885,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2018,0.2898929441098171,0.0112823213116801,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2019,0.307613549698255,0.029002926900118,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2020,0.3231017590316318,0.0444911362334948,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2021,0.2661212108876005,-0.0124894119105364,kPa,center
+VPD,VPD_single_source,TPMFD-derived VPD,2022,0.3180854116805962,0.0394747888824593,kPa,center
+VPD,VPD_TPMFD,TPMFD-derived VPD,1982,0.3044443568685274,0.0258337340703905,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1983,0.3115654738451733,0.0329548510470363,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1984,0.3436036525916545,0.0649930297935176,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1985,0.2688091751643033,-0.0098014476338335,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1986,0.3111538844152697,0.0325432616171327,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1987,0.3079339824461549,0.0293233596480179,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1988,0.2782134291529019,-0.0003971936452349,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1989,0.285590831140274,0.0069802083421371,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1990,0.2683072204046831,-0.0103034023934537,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1991,0.2699657206758195,-0.0086449021223173,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1992,0.2595853591198574,-0.0190252636782795,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1993,0.2752713988049211,-0.0033392239932158,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1994,0.3408685788161975,0.0622579560180606,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1995,0.3176821239346854,0.0390715011365485,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1996,0.2430231745005273,-0.0355874482976096,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1997,0.2494366049735189,-0.0291740178246179,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1998,0.265836190215045,-0.0127744325830919,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,1999,0.2347382293442974,-0.0438723934538395,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2000,0.2084580723364115,-0.0701525504617253,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2001,0.2243236991340508,-0.054286923664086,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2002,0.2199213057416731,-0.0586893170564637,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2003,0.2155328572510951,-0.0630777655470417,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2004,0.2543047352202931,-0.0243058875778438,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2005,0.2410120253583256,-0.0375985974398113,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2006,0.2631267505140359,-0.0154838722841009,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2007,0.2780444587609403,-0.0005661640371966,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2008,0.2337569058724233,-0.0448537169257135,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2009,0.3328777940534771,0.0542671712553401,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2010,0.3060604483408732,0.0274498255427363,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2011,0.2577750340682904,-0.0208355887298465,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2012,0.2720708601924799,-0.0065397626056569,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2013,0.3088158037983117,0.0302051810001748,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2014,0.301685066753435,0.023074443955298,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2015,0.3566443407206048,0.0780337179224679,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2016,0.2597986529322287,-0.0188119698659082,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2017,0.2479824618529484,-0.0306281609451885,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2018,0.2898929441098171,0.0112823213116801,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2019,0.307613549698255,0.029002926900118,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2020,0.3231017590316318,0.0444911362334948,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2021,0.2661212108876005,-0.0124894119105364,kPa,product
+VPD,VPD_TPMFD,TPMFD-derived VPD,2022,0.3180854116805962,0.0394747888824593,kPa,product
+Wind,Wind_single_source,TPMFD near-surface wind speed,1982,3.4858650904394755,0.5412176286820851,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1983,3.324030111677875,0.3793826499204846,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1984,3.3752263847145514,0.430578922957161,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1985,3.219959676627817,0.2753122148704268,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1986,3.2489601739453,0.3043127121879094,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1987,3.3606975570278546,0.4160500952704642,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1988,3.099132736046524,0.1544852742891334,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1989,3.24905954159234,0.3044120798349494,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1990,3.0168045205348606,0.0721570587774702,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1991,3.138326190914857,0.1936787291574666,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1992,2.950855351226347,0.0062078894689565,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1993,3.031236860265272,0.0865893985078818,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1994,2.9552400809478083,0.0105926191904179,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1995,2.9523067617457563,0.007659299988366,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1996,2.7887712965631843,-0.155876165194206,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1997,2.807080201434516,-0.137567260322875,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1998,2.847386078507248,-0.0972613832501423,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,1999,2.788456992116917,-0.1561904696404732,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2000,2.620021439974776,-0.3246260217826147,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2001,2.6234435989108507,-0.3212038628465397,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2002,2.646108512486866,-0.2985389492705237,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2003,2.7981015800044053,-0.146545881752985,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2004,2.8521198393752445,-0.0925276223821458,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2005,2.765729705104804,-0.1789177566525861,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2006,2.7682334180002504,-0.1764140437571399,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2007,2.8235418791940443,-0.121105582563346,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2008,2.682808202316754,-0.2618392594406362,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2009,2.906665656450364,-0.0379818053070266,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2010,2.8662694775689745,-0.0783779841884158,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2011,2.6729629963594985,-0.2716844653978918,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2012,2.7111725255497627,-0.2334749362076276,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2013,2.7814938885643925,-0.1631535731929978,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2014,3.008481194794857,0.0638337330374665,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2015,3.128738733980373,0.1840912722229828,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2016,3.02034752961834,0.0757000678609496,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2017,2.850625609808391,-0.0940218519489994,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2018,2.989267094629536,0.0446196328721457,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2019,2.9191722119443755,-0.0254752498130148,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2020,2.9225402615902603,-0.02210720016713,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2021,2.875620139046797,-0.0690273227105935,m s-1,center
+Wind,Wind_single_source,TPMFD near-surface wind speed,2022,2.857684830450592,-0.086962631306799,m s-1,center
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1982,3.4858650904394755,0.5412176286820851,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1983,3.324030111677875,0.3793826499204846,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1984,3.3752263847145514,0.430578922957161,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1985,3.219959676627817,0.2753122148704268,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1986,3.2489601739453,0.3043127121879094,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1987,3.3606975570278546,0.4160500952704642,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1988,3.099132736046524,0.1544852742891334,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1989,3.24905954159234,0.3044120798349494,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1990,3.0168045205348606,0.0721570587774702,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1991,3.138326190914857,0.1936787291574666,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1992,2.950855351226347,0.0062078894689565,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1993,3.031236860265272,0.0865893985078818,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1994,2.9552400809478083,0.0105926191904179,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1995,2.9523067617457563,0.007659299988366,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1996,2.7887712965631843,-0.155876165194206,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1997,2.807080201434516,-0.137567260322875,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1998,2.847386078507248,-0.0972613832501423,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,1999,2.788456992116917,-0.1561904696404732,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2000,2.620021439974776,-0.3246260217826147,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2001,2.6234435989108507,-0.3212038628465397,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2002,2.646108512486866,-0.2985389492705237,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2003,2.7981015800044053,-0.146545881752985,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2004,2.8521198393752445,-0.0925276223821458,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2005,2.765729705104804,-0.1789177566525861,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2006,2.7682334180002504,-0.1764140437571399,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2007,2.8235418791940443,-0.121105582563346,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2008,2.682808202316754,-0.2618392594406362,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2009,2.906665656450364,-0.0379818053070266,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2010,2.8662694775689745,-0.0783779841884158,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2011,2.6729629963594985,-0.2716844653978918,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2012,2.7111725255497627,-0.2334749362076276,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2013,2.7814938885643925,-0.1631535731929978,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2014,3.008481194794857,0.0638337330374665,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2015,3.128738733980373,0.1840912722229828,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2016,3.02034752961834,0.0757000678609496,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2017,2.850625609808391,-0.0940218519489994,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2018,2.989267094629536,0.0446196328721457,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2019,2.9191722119443755,-0.0254752498130148,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2020,2.9225402615902603,-0.02210720016713,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2021,2.875620139046797,-0.0690273227105935,m s-1,product
+Wind,Wind_TPMFD,TPMFD near-surface wind speed,2022,2.857684830450592,-0.086962631306799,m s-1,product

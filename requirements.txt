@@ -1,0 +1,13 @@
+# Python 3.10.22. Versions inspected in the reproduction environment.
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+scipy==1.15.3
+xarray==2025.6.1
+netCDF4==1.7.4
+Pillow==12.3.0
+shapely==2.1.2
+geopandas==1.1.4
+pyogrio==0.13.0
+pyshp==3.1.11
+pyhdf==0.11.7

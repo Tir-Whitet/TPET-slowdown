@@ -1,0 +1,2 @@
+metric_x,metric_y,period,n,pearson_r,p_value_nominal,inference_note
+U500_TP,East_dynamic,1982-2022,41,-0.8990684390435054,1.4368827910277038e-15,"raw annual observations; association, not causation; no test on smoothed series"
