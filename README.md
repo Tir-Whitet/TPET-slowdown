@@ -2,7 +2,7 @@
 
 Reproduction materials for *A Slowdown in the Increase of Warm-Season Evapotranspiration over a Warming and Wetting Tibetan Plateau*, prepared for JGR: Atmospheres. The analysis compares regional evapotranspiration (ET), surface conditions, moisture transport and 500-hPa circulation.
 
-**Review copy.** The December 27, 2026 manuscript and supplement are the reference. Publication, licensing and data redistribution are pending. The local data directory is excluded from Git. A code-only checkout requires the separately cleared data bundle before rendering. No public archive DOI has been assigned here.
+**Review copy.** The December 27, 2026 manuscript and supplement are the reference. Publication and data redistribution are pending. The local data directory is excluded from Git. A code-only checkout requires the separately cleared data bundle before rendering. No public archive DOI has been assigned here.
 
 ## Study design
 
@@ -30,4 +30,4 @@ The driver verifies every input digest, checks regional estimates and intervals,
 - `code/` contains the renderers, regional checks and sensitivity analysis. `code/analysis/` contains selected computation functions. Source archives, access credentials and downloads are excluded.
 - [source_index.csv](source_index.csv) maps files to their source basenames and hashes. [variables.csv](variables.csv) describes spatial data. [render_comparison.csv](render_comparison.csv) separates manuscript matching from redraw differences. [CHANGES.md](CHANGES.md) records adaptations.
 
-All ten presentation items were regenerated locally from the staged data. Pixel identity varies. Raw-to-result execution was not tested. Two original AVHRR HDF files were absent even though their dates exist in the merged series. The provider provenance of the BESS extension, the boundary terms and the manuscript description of precipitation panel 4f need review. Use [CITATION.cff](CITATION.cff) as draft metadata only. [LICENSE](LICENSE) grants no rights.
+All ten presentation items were regenerated locally from the staged data. Pixel identity varies. Raw-to-result execution was not tested. Two original AVHRR HDF files were absent even though their dates exist in the merged series. The provider provenance of the BESS extension, the boundary terms and the manuscript description of precipitation panel 4f need review. Use [CITATION.cff](CITATION.cff) as draft metadata only. The author-owned source code is licensed under the [MIT License](LICENSE).
